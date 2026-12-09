@@ -1,6 +1,5 @@
 name: two-jobs-workflow
 on:
-  push:
   workflow_dispatch:
 
 jobs:
