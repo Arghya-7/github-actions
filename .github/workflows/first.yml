@@ -1,0 +1,13 @@
+name: first-workflow
+on:
+  push:
+  workflow_call:
+jobs:
+  firstjob:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print hello world
+        run: echo "Hello world"
+      - name: Print exit 
+        run: echo "Exit"
