@@ -12,7 +12,7 @@ jobs:
 
         steps:
             - name : first job
-              run: "First job"
+              run: echo "First job"
 
     dependent-second-job:
         if: ${{ github.event.workflow_run.conclusion == 'success' }}
