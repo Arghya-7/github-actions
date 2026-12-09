@@ -1,0 +1,26 @@
+name: Sequential Workflow
+on:
+  workflow_dispatch:
+  push: 
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print first job 
+        run: echo "First job"
+  second-job:
+    needs: [first-job]
+    runs-on: ubuntu-latest
+
+    steps: 
+      - name: print second job
+        run: echo "second job"
+  third-job:
+    needs: [second-job]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: print third job
+        run: echo "Third job"
